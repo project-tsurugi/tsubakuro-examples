@@ -27,7 +27,7 @@ distTar {
     archiveFileName = "${project.name}.tar.gz"
     archiveExtension = 'tar.gz'
     compression = Compression.GZIP
-    duplicatesStrategy 'exclude'
+    duplicatesStrategy = 'exclude'
     useFileSystemPermissions()
 }
 distZip.enabled = false
