@@ -28,6 +28,7 @@ distTar {
     archiveExtension = 'tar.gz'
     compression = Compression.GZIP
     duplicatesStrategy 'exclude'
+    useFileSystemPermissions()
 }
 distZip.enabled = false
 
